@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Мій улюблений письменник</title>
+    <style>
+        body {font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;}
+        h1 {color: #006400;
+            text-align: center;
+        p {background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            line-height: 1.6;}
+        blockquote {font-style: italic;
+            margin: 15px;
+            padding: 10px;
+            background-color: #eef;
+            border-left: 5px solid #88f;}
+        q {color: #800000;
+            font-weight: bold;}
+        strong {color: #000080;}
+        em {color: #8B000;}
+    </style>
+</head>
+<body>
+    <h1>Мій улюблений письменник</h1>
+    <p>
+        Моїм улюбленим письменником є <strong>Тарас Шевченко</strong>, видатний український поет і художник. 
+        Його творчість пройнята <em>любов’ю до Батьківщини</em> та прагненням свободи. 
+        Як він писав у своїх творах:
+        <blockquote>
+            Свою Україну любіть, любіть її... Во время люте, в остатню тяжкую минуту 
+            за неї Господа моліть.
+        </block
